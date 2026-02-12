@@ -1,0 +1,33 @@
+body{
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+.form{
+    background-color: rgb(230, 228, 228);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 500px;
+    height: 250px;
+    margin: 0 auto;
+    border: 1px solid lightslategray;
+    margin-top: 50px;
+    border-radius: 5px;
+}
+select{
+    padding: 10px;
+    width: 100px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+button{
+    padding: 10px;
+    width: 100px;
+    border: 1px solid rgb(50, 90, 251);
+    border-radius: 5px;
+    background-color: rgb(50, 90, 251);
+    color: white;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.1);
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}

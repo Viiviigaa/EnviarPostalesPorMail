@@ -1,0 +1,24 @@
+body{
+    text-align: center;
+    background-color: whitesmoke;
+}
+table{
+    margin: 0 auto;
+}
+.apper{
+    padding: 10px;
+}
+select[multiple] {
+  width: 100px;
+  height: 150px;
+}
+#formulario{
+    background-color: rgb(230, 228, 228);
+    border-radius: 10px;
+    padding: 20px;
+    width: 60%;
+    margin: 0 auto;
+    margin-top: 100px;
+    border: 1px solid grey;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
